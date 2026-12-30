@@ -2,6 +2,6 @@ repository = "https://github.com/lfuelling/openidea-ansible-plugin"
 suggest = [ "ansible.cfg", "site.yml", "playbook.yml", "group_vars", "host_vars", "roles", "requirements.yml", "playbooks" ]
 
 [[versions]]
-version = "1.0.2"
-package = "https://github.com/lfuelling/openidea-ansible-plugin/releases/download/v1.0.2/lfuelling.ansible-1.0.2.oiplugin"
-sha256 = "b937454301341ddc4647f5effdde6fc269d273f198b5a3666fb140c839aadc1e"
+version = "1.1.0"
+package = "https://github.com/lfuelling/openidea-ansible-plugin/releases/download/v1.1.0/lfuelling.ansible-1.1.0.oiplugin"
+sha256 = "f83fb7fc6a75b3319f2624f858ddea7b4a873b3d0ac61c7f8c440efb9576f7d2"
