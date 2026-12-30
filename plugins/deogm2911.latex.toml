@@ -19,3 +19,8 @@ sha256 = "383a98e9343cbbaaaaacc90aa611458ed221cc31c3d732720443ea0e18631432"
 version = "0.4.0"
 package = "https://github.com/DeoGM2911/openidea-latex/releases/download/v0.4.0/deogm2911.latex-0.4.0.oiplugin"
 sha256 = "affb748dc26f3ffc8b32fb53bedc0d6f5236d6e5521dd308830c8cd5cc5f6c4d"
+
+[[versions]]
+version = "0.4.1"
+package = "https://github.com/DeoGM2911/openidea-latex/releases/download/v0.4.1/deogm2911.latex-0.4.1.oiplugin"
+sha256 = "dee4961ab4a0df8f755fe1ce84eba4daba1734ada25a38debcdbf6beb86d815f"
